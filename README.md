@@ -18,6 +18,11 @@ Built and programmed an Otto-inspired biped robot capable of walking, obstacle d
 - Calibrated servo motions (`trimYL`, `trimYR`, `trimRL`, `trimRR`) to improve balance and stability
 - Assembled and tested the robot using low-cost and open-source hardware
 
+
+<img width="360" height="640" alt="ottoo gif" src="https://github.com/user-attachments/assets/d683452c-779b-4c98-8be4-65b379181cbd" />
+
+
+
 ## Pinout / Wiring
 
 | Component | Arduino Nano Pin |
